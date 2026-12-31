@@ -1,0 +1,43 @@
+---
+title: First milestone
+description: A proposal to find a TypeScript function definition from a nested folder in a Git worktree.
+icon: Flag
+status: Proposed
+originalUrl: https://github.com/kipray/kipray/blob/canary/docs/first-milestone.md
+---
+
+A developer working several directories deep should be able to ask where a function is defined without switching to the repository root. The desktop app and CLI should agree on the answer.
+
+## Example
+
+Use a test worktree with two source files. The developer starts in the nested folder.
+
+```files
+apps/
+└── web/
+    └── src/
+        └── calendar.ts
+src/
+└── date.ts
+```
+
+Define the function in `src/date.ts`. Hover over or tap its name to inspect the return type.
+
+<include meta='title="src/date.ts" twoslash'>../examples/date.ts</include>
+
+Import the function in `apps/web/src/calendar.ts` and call it there. Start each client in `apps/web/src` and ask “Where is `formatDate` defined?”
+
+The [expected location](/docs/shared-core#example-result) is **`src/date.ts:1`**. Neither the import nor the call is a definition.
+
+## Acceptance criteria
+
+- [ ] The CLI returns the path relative to the worktree root and a one-based line number.
+- [ ] The desktop app opens the same file at the same line when the user selects the result.
+- [ ] The result stays the same in a linked Git worktree.
+- [ ] If a second file defines the same name, both clients show both definitions.
+- [ ] If the name is absent, the answer reports no match and includes no invented location.
+- [ ] Neither client changes the contents of the worktree.
+
+## Scope
+
+Start with named TypeScript function declarations in the active worktree. Exclude dependencies, generated output, cross-language resolution, and edits from this proposal.

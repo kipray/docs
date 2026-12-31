@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1275" height="450" viewBox="0 0 425 150" role="img" aria-label="Kipray">
+<defs>
+<linearGradient id="kipray-b3-wordmark-dark-bg" gradientUnits="userSpaceOnUse" x1="4" y1="65" x2="86" y2="9">
+  <stop offset="0" stop-color="#A296FF"/>
+  <stop offset="0.37" stop-color="#6C96FF"/>
+  <stop offset="0.76" stop-color="#4CC7F0"/>
+  <stop offset="1" stop-color="#74E1F3"/>
+</linearGradient>
+<linearGradient id="kipray-b3-wordmark-dark-bg-dot" x1="10%" y1="88%" x2="90%" y2="12%">
+  <stop offset="0" stop-color="#70E0F6"/>
+  <stop offset="0.75" stop-color="#ADF4FE"/>
+  <stop offset="1" stop-color="#D5FAFF"/>
+</linearGradient>
+<linearGradient id="kipray-b3-wordmark-dark-bg-edge" gradientUnits="userSpaceOnUse" x1="4" y1="65" x2="86" y2="9">
+  <stop offset="0" stop-color="#AAB5FF" stop-opacity="0"/>
+  <stop offset="0.55" stop-color="#A0F7FF" stop-opacity="0.28"/>
+  <stop offset="1" stop-color="#F2FDFF" stop-opacity="0.52"/>
+</linearGradient>
+</defs>
+<g transform="translate(7 14)">
+<g fill="#F5F7FA" fill-rule="evenodd">
+  <path d="M0 10Q0 0 10 0H12Q22 0 22 10V29.5C22 32.9 21.35 34.4 18.5 37.1L5.9 49.6C2.8 52.7 0 51.8 0 48ZM0 82.5C0 78.25 1.25 76.4 4.7 74.25C16.2 67.25 26.4 61.15 36.2 55.75C44.5 51.15 48.4 52 54.2 58.35L82.8 89.8C87.8 95.4 85.8 100 78.6 100H70C62.9 100 59.4 98.4 54 92.4L36.7 72.7Q33.2 68.75 29.5 71.1L25.2 73.9Q22 75.8 22 79.4V90Q22 100 12 100H10Q0 100 0 90Z"/>
+  <path fill="url(#kipray-b3-wordmark-dark-bg)" d="M2.5 63.25C26 43.8 39.4 17.9 69.6 4.95Q77.3 1.6 84.1.3C86.3-.1 87.8 1.05 87.5 3.65A18.6 18.6 0 0 0 88.6 14.55Q89.95 17.35 87.25 19.3C59.5 39.25 32.7 48.1 5.15 66.25C1.65 68.55-.6 66.2 2.5 63.25Z"/>
+  <path fill="url(#kipray-b3-wordmark-dark-bg-edge)" d="M2.5 63.25C30.65 42.25 64.4 38.85 87.5 3.65A18.6 18.6 0 0 0 88.6 14.55Q89.95 17.35 87.25 19.3C59.5 39.25 32.7 48.1 5.15 66.25C1.65 68.55-.6 66.2 2.5 63.25Z"/>
+  <circle fill="url(#kipray-b3-wordmark-dark-bg-dot)" cx="106" cy="6" r="12"/>
+  <path transform="translate(96 0)" d="M0 35.5Q0 27 8.5 27H11.5Q20 27 20 35.5V91.5Q20 100 11.5 100H8.5Q0 100 0 91.5Z"/>
+  <path transform="translate(128 0)" d="M0 35.5Q0 27 8.5 27H11Q19.5 27 19.5 35.5V37C24 29.5 32 25.5 42 25.5C61.5 25.5 75 41 75 63.5S61.5 101.5 42 101.5C32 101.5 24.5 97.5 20 90.5V118.5Q20 127 11.5 127H8.5Q0 127 0 118.5ZM19 63.5C19 76 26 84.5 37 84.5S55 76 55 63.5 48 42.5 37 42.5 19 51 19 63.5Z"/>
+  <path transform="translate(212 0)" d="M0 35.5Q0 27 8.5 27H11Q19.5 27 19.5 35.5V41C23 31.9 29.8 26 39.6 26Q44.6 26 44.6 31.5V39.3Q44.6 46 38.6 46C26.5 46 20 53.5 20 67V91.5Q20 100 11.5 100H8.5Q0 100 0 91.5Z"/>
+  <path transform="translate(261 0)" d="M3 44C7 32 18.2 25.5 35.5 25.5C55 25.5 66 35 66 53.5V91.5Q66 100 57.5 100H55.5Q47 100 47 91.5V91.5C42.5 98 34.5 101.5 24 101.5C9.5 101.5 0 93.5 0 80.5C0 66 10 59 28 57L46.5 55V52C46.5 44 42.5 40.5 34 40.5C27.6 40.5 23.7 42.6 21.5 47Q19.6 51 15.2 50.6L7.5 50Q1.4 49.5 3 44ZM46.5 67L32.5 68.5C23.5 69.5 20 72.5 20 78.5C20 84 24 87 31 87C40.5 87 46.5 81 46.5 72Z"/>
+  <path transform="translate(334 0)" d="M2 37.6C-.8 30.7 2.3 27 8.6 27H12Q19 27 21.3 33.9L36.9 75.1Q38.5 79.1 39.9 75L54 34Q56.3 27 63.1 27H67.7C74.4 27 76.7 31.6 74.1 38.4L46.9 105.2C41.1 119.7 32 128.4 14.6 128.4C9.2 128.4 5.9 125.7 5.9 120.9C5.9 116 8.4 113.7 14 112.2C22.3 109.9 26.5 105.9 28.7 100.1Z"/>
+</g>
+</g>
+</svg>

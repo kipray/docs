@@ -1,0 +1,21 @@
+---
+title: Introduction
+description: Kipray is a coding agent for the desktop and terminal. Both clients will use the same core to answer questions about your code.
+icon: BookOpen
+---
+
+<ImageZoom className="core-diagram" src="/shared-core.svg" alt="A terminal and a desktop window connected to the same Kipray core" width="800" height="224" />
+
+## One core, two clients
+
+Ask a question from any folder in a Git worktree. The [agent core](/docs/architecture) will find the relevant code and return source locations. The terminal will print the results, and the desktop app will let you open each match in context.
+
+## Example lookup
+
+The [first milestone](/docs/first-milestone) proposes a read-only search. Imagine working in `apps/web/src` and asking where `formatDate` is defined. Both clients should point to `src/date.ts:1`.
+
+<LookupExample />
+
+## Project status
+
+Kipray is in the design phase. There’s no runnable agent yet. The [shared core decision](/docs/shared-core) explains what’s settled and which implementation choices remain open.

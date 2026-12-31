@@ -1,0 +1,129 @@
+@import 'tailwindcss' source(none);
+@import 'fumadocs-ui/css/neutral.css';
+@import 'fumadocs-ui/css/preset.css';
+
+@import 'fumadocs-twoslash/twoslash.css';
+@import 'katex/dist/katex.min.css';
+@source '../../node_modules/fumadocs-twoslash/dist/ui';
+
+/* Keep client and SSR class discovery independent of generated build output. */
+@source '../';
+@source '../../content';
+
+@font-face {
+  font-family: Inter;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('@fontsource-variable/inter/files/inter-latin-wght-normal.woff2') format('woff2');
+}
+
+@theme {
+  --font-sans: Inter, system-ui, sans-serif;
+}
+
+:root {
+  --fd-layout-width: 100%;
+}
+
+:root:not(.dark) {
+  --color-fd-background: #fff;
+  --color-fd-card: #fafafa;
+  --color-fd-secondary: #f5f5f5;
+  --color-fd-ring: #737373;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 5.5rem;
+  }
+  body {
+    font-family: var(--font-sans);
+  }
+}
+
+/* Status badges in page tree */
+.fd-page-tree-item-name {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 8px;
+}
+.fd-page-tree-item-name [data-status] {
+  margin-inline-start: auto;
+  font-weight: 500;
+}
+[data-status='Accepted'],
+[data-status='Proposed'] {
+  font-size: 0.6875rem;
+  line-height: 1.55;
+  border-radius: 5px;
+  padding: 0 5px;
+  color: var(--color-fd-foreground);
+  background: var(--color-fd-accent);
+}
+[data-status='Proposed'] {
+  color: var(--color-fd-muted-foreground);
+  background: var(--color-fd-muted);
+}
+
+/* Hide search keyboard legend when there are no results or on touch/compact screens */
+#fd-search-dialog-content:not(:has([role='option'])) > :has(> .search-keys) {
+  display: none;
+}
+@media (max-width: 40rem), (pointer: coarse), (max-height: 30rem) {
+  #fd-search-dialog-content > :has(> .search-keys) {
+    display: none;
+  }
+}
+
+/* Diagrams, math & Twoslash keyboard focus */
+#nd-page [role='button']:has(> :is(.mermaid-diagram, .core-diagram)) {
+  width: 100%;
+}
+#nd-page .mermaid-diagram {
+  width: 100%;
+  border-radius: 12px;
+}
+.dark .mermaid-diagram {
+  filter: invert(0.93) hue-rotate(180deg);
+}
+#nd-page .core-diagram {
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border-radius: 14px;
+  background: var(--color-fd-card);
+}
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-block: 0.25rem;
+}
+#nd-page .twoslash-hover:focus-visible {
+  outline: 2px solid var(--color-fd-ring);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+/* Mobile code wrapping without shifting Twoslash inline-block tokens */
+@media (max-width: 40rem) {
+  #nd-page .core-diagram {
+    aspect-ratio: 3.1;
+    object-fit: cover;
+  }
+  #nd-page .shiki pre {
+    width: 100%;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+  }
+  #nd-page .shiki .line {
+    padding-inline-start: calc(1rem + 2ch);
+    text-indent: -2ch;
+  }
+  #nd-page .shiki .line > * {
+    text-indent: 0;
+  }
+  #nd-page .shiki:has(> .absolute) .line:first-child {
+    padding-inline-end: 2.5rem;
+  }
+}

@@ -1,0 +1,16 @@
+.DS_Store
+node_modules/
+.output/
+.output-cloudflare/
+.nitro/
+.tanstack/
+.vitest/
+.wrangler/
+.source/
+dist/
+.env
+.env.*
+.dev.vars*
+*.log
+test-results/
+playwright-report/

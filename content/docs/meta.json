@@ -1,0 +1,15 @@
+{
+  "title": "Kipray Docs",
+  "pages": [
+    "---Getting started---",
+    "index",
+    "first-milestone",
+    "---Design---",
+    "architecture",
+    "shared-core",
+    "---Resources---",
+    "docs-workflow",
+    "external:[Contributing](https://github.com/kipray/kipray/blob/canary/CONTRIBUTING.md)",
+    "external:[Security](https://github.com/kipray/kipray/blob/canary/SECURITY.md)"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "files": [
+          "src/styles/app.css"
+        ],
+        "createdAt": "2026-12-31T08:14:08.145Z",
+        "reason": "Codex: Kipray Docs has self-hosted variable Inter since eb363ab. Its 550, 640 and 680 weights distinguish navigation and headings, and the layout was verified at 21 viewport widths."
+      }
+    ]
+  }
+}

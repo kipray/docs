@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 120,
+  "semi": false,
+  "singleQuote": true,
+  "arrowParens": "avoid",
+  "sortPackageJson": false,
+  "ignorePatterns": ["src/routeTree.gen.ts", "pnpm-lock.yaml", ".impeccable/"],
+  "overrides": [
+    {
+      "files": ["**/*.{md,mdx}"],
+      "options": { "embeddedLanguageFormatting": "off" }
+    }
+  ]
+}

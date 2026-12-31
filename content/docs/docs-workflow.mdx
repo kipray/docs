@@ -1,0 +1,54 @@
+---
+title: Docs workflow
+description: Preview a change to the English design documents and check it on Node.js, Docker or Cloudflare Workers.
+icon: FilePenLine
+---
+
+## Edit a page
+
+### 1. Start the site
+
+From a checkout of [kipray/docs](https://github.com/kipray/docs), use Node.js 24 and the pnpm version pinned in `package.json`. Install the locked dependencies and start the development server.
+
+```bash
+pnpm install --frozen-lockfile
+pnpm run dev
+```
+
+Open [the local site](http://localhost:3000/docs).
+
+### 2. Update the document
+
+Edit the corresponding MDX file in `content/docs`. To include a new page in the sidebar, add its filename without the extension to `meta.json`.
+
+:::note[Design status]
+Use `status: Proposed` for work under discussion and `status: Accepted` for a recorded decision. Omit the field for general guides.
+:::
+
+### 3. Check the result
+
+Follow the sidebar link, search for a phrase from the new section and check the heading it opens. Use **Copy Markdown** to verify the page also reads well as plain text.
+
+## Preview a production build
+
+Choose the runtime you want to test. Run these commands from the repository root.
+
+```bash tab="Node.js"
+pnpm run build
+pnpm start
+```
+
+```bash tab="Docker"
+docker build -t kipray-docs .
+docker run --rm -p 127.0.0.1:3000:3000 kipray-docs
+```
+
+```bash tab="Cloudflare"
+pnpm run build:cloudflare
+pnpm run check:cloudflare
+pnpm run preview:cloudflare
+```
+
+Check `/healthz` on the selected server. It should return `ok`. The local Worker listens on port 8787 by default. The Node.js and Docker examples use port 3000.
+
+Follow the [Playwright instructions](https://github.com/kipray/docs#verify-either-target) to run the HTTP and browser tests against your preview.

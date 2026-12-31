@@ -1,0 +1,29 @@
+Dockerfile
+  s_cb3db10a612648::t_f0372cafa59373 4
+README.md
+  s_cb3db10a612648::t_75fb44fc7fc8cf 18-29
+commitlint.config.js
+  s_cb3db10a612648::t_87150e02ff91a2 1-3
+lefthook.yml
+  s_cb3db10a612648::t_db259d6f8ad2c7 1-4
+package-lock.json
+  s_cb3db10a612648::t_11284a17b91962 24-25,37,524-824,2425-2453,3785-3827,3843-3855,3943-3952,4063-4095,4152-4200,4221-4247,4379-4385,4413-4422,4437-4446,4457-4469,4680-4703,5067-5089,5105-5120,5341-5377,5408-5414,5505-5518,5557-5734,5984-5990,7341-7353,7379-7397,7873-7882,7889-7898,8093-8109,8124-8139,8564-8576,8788-8823,8862-8871,8893-8920
+package.json
+  s_cb3db10a612648::t_ea7b169e6c78df 21-23,41-42,54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "1d19adb105405a1b3f486bc47975828b4e545683",
+  "prompts": {},
+  "sessions": {
+    "s_cb3db10a612648": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cad9-aa0f-7fa3-84fc-32178666a6ec",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Zack <heyloyep@gmail.com>"
+    }
+  }
+}

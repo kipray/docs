@@ -1,0 +1,71 @@
+.dockerignore
+  s_cb3db10a612648::t_fcc74d1872b0d1 6-7
+README.md
+  s_cb3db10a612648::t_108903832ae0fa 20,34-52,55,110,122
+content/docs/architecture.mdx
+  s_cb3db10a612648::t_851a141458d687 22-29
+content/docs/docs-workflow.mdx
+  s_cb3db10a612648::t_4c475702b15b0d 1-59
+content/docs/first-milestone.mdx
+  s_cb3db10a612648::t_faf6c15867623e 5,12,14-20,23-26,29
+content/docs/index.mdx
+  s_cb3db10a612648::t_e466acb2d38acc 7
+content/docs/meta.json
+  s_cb3db10a612648::t_d4b380819ac95f 2,11
+content/docs/shared-core.mdx
+  s_cb3db10a612648::t_acd5f1e307d723 5,18-40
+content/examples/date.ts
+  s_cb3db10a612648::t_5a0954bfd00deb 1-3
+content/examples/location.ts
+  s_cb3db10a612648::t_dbe0c9db5c9691 1-7
+package-lock.json
+  s_cb3db10a612648::t_bb6037ce8b5181 15,17,20-21,24,27,33-35,37-39,42,2968-2974,3510-3520,3705-3713,3870-3876,3891-3903,4381-4452,4567-4623,4692-4705,4868-4883,5208-5229,5373-5392,5612-5631,5753-5772,6411-6443,6518-6543,6828-6847,6879-6895,6914-6930,7433-7447,7645-7659
+package.json
+  s_cb3db10a612648::t_e3bf28aede06bf 10,12,20-21,30,32,35-36,39,42,48-50,52-54,57
+scripts/check-links.mjs
+  s_cb3db10a612648::t_64310cc7c4b3d5 1-24
+scripts/smoke.mjs
+  s_cb3db10a612648::t_9ea000e77524b8 31-33,44,60-82,101-102,104
+source.config.ts
+  s_cb3db10a612648::t_4ae192413c7b38 1-70
+src/components/mdx.tsx
+  s_cb3db10a612648::t_5654a07b3b2283 1-21
+src/lib/llms.ts
+  s_cb3db10a612648::t_aecb4e54b26c06 1-13
+src/lib/source.ts
+  s_cb3db10a612648::t_32883a2c9004ab 2-3,7,12,17-21,25-34,44,49
+src/routeTree.gen.ts
+  s_cb3db10a612648::t_97d40f9289cb0f 15,35-39,64,73,84,93-99,101-108,114,125,154-160,208
+src/routes/_docs/docs.$.tsx
+  s_cb3db10a612648::t_18dffccd0c8ca8 5,46
+src/routes/llms-full[.]txt.ts
+  s_cb3db10a612648::t_780f591e73d4a1 1-12
+src/routes/llms.$.ts
+  s_cb3db10a612648::t_db4921163594c4 2,14
+src/routes/llms[.]txt.ts
+  s_cb3db10a612648::t_9160fc886336d2 2,7-9
+src/styles/app.css
+  s_cb3db10a612648::t_9fa73aa92937ac 5-8,75-91
+tests/docs.spec.ts
+  s_cb3db10a612648::t_2f37f1543afbc1 42,70-137
+tsconfig.json
+  s_cb3db10a612648::t_8aab8f1f2fff40 2
+vite.config.ts
+  s_cb3db10a612648::t_7f20c65591c26f 21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "251d52d214d82f03cafb1818bce685b82839aa86",
+  "prompts": {},
+  "sessions": {
+    "s_cb3db10a612648": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cad9-aa0f-7fa3-84fc-32178666a6ec",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Zack <heyloyep@gmail.com>"
+    }
+  }
+}

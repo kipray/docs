@@ -1,0 +1,43 @@
+README.md
+  s_cb3db10a612648::t_c1395fa913cfcb 38
+content/docs/architecture.mdx
+  s_cb3db10a612648::t_e8821f8893f4d9 5
+content/docs/first-milestone.mdx
+  s_cb3db10a612648::t_8e507cf98ff78f 6
+content/docs/meta.json
+  s_cb3db10a612648::t_bc00106dca6498 12-13
+content/docs/shared-core.mdx
+  s_cb3db10a612648::t_99c9fb5ee52e97 6
+scripts/smoke.mjs
+  s_cb3db10a612648::t_3017c808340216 39,41-43,61-65
+src/components/document-footer.tsx
+  s_cb3db10a612648::t_509469c598fd8b 1-53
+src/lib/llms.ts
+  s_cb3db10a612648::t_09c0bb9f4f1c69 11-14
+src/lib/source.ts
+  s_cb3db10a612648::t_c50f18c6ba236f 20
+src/routes/_docs/docs.$.tsx
+  s_cb3db10a612648::t_5c5ea1055091c5 5,33,40,49
+src/routes/_docs/route.tsx
+  s_cb3db10a612648::t_c503bc721b624c 13-16
+src/styles/app.css
+  s_cb3db10a612648::t_60568a8a60c01d 140-185
+tests/docs.spec.ts
+  s_cb3db10a612648::t_59d2f042c466b2 137-154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "15e2be967f5e87032549428328bfa10c9275635a",
+  "prompts": {},
+  "sessions": {
+    "s_cb3db10a612648": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cad9-aa0f-7fa3-84fc-32178666a6ec",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Zack <heyloyep@gmail.com>"
+    }
+  }
+}

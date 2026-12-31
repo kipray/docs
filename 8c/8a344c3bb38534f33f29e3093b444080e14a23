@@ -1,0 +1,150 @@
+src/routes/api/search.ts
+  s_cb3db10a612648::t_ebbe03475f9a1b 1-4,10-13
+  s_67cd5dd8a6b1d2::t_073f732b92e66b 5-9
+src/routeTree.gen.ts
+  s_cb3db10a612648::t_1e4ae6b8074c68 1-224
+scripts/smoke.mjs
+  s_67cd5dd8a6b1d2::t_90d84d235eb6ac 110-112,115-121
+  s_67cd5dd8a6b1d2::t_656769c52b2bbe 114
+  s_67cd5dd8a6b1d2::t_015aef6d8efdfc 113
+  s_cb3db10a612648::t_39879eeedafa39 1-109,122-129
+src/routes/llms-full[.]txt.ts
+  s_cb3db10a612648::t_cbfca19d4b2a49 1-12
+tsconfig.json
+  s_cb3db10a612648::t_f7c89ffcb6ea21 1-16
+src/components/mdx-copy.tsx
+  s_67cd5dd8a6b1d2::t_4adb7de76bc92e 1-9,11-24,26-60,62-69,71-75,77-89,92-124
+  s_67cd5dd8a6b1d2::t_fc3ba829a5f393 10,25,61,76,90-91
+  s_67cd5dd8a6b1d2::t_656769c52b2bbe 70
+src/routes/index.tsx
+  s_cb3db10a612648::t_ec341c74fb4b46 1-7
+public/wordmark.svg
+  s_cb3db10a612648::t_81f714d1f5a25a 1-32
+.impeccable/config.json
+  s_cb3db10a612648::t_94633b0db91b7e 1-17
+src/routes/healthz.ts
+  s_cb3db10a612648::t_8ac7a7b8f78289 1-11
+pnpm-workspace.yaml
+  s_cb3db10a612648::t_ff27c947faa056 1-4
+PRODUCT.md
+  s_cb3db10a612648::t_4e251afae4d0f9 1-19
+README.md
+  s_cb3db10a612648::t_c99fbc98d0e782 1-15,17-62,64-136
+  s_67cd5dd8a6b1d2::t_015aef6d8efdfc 16,63
+content/docs/index.mdx
+  s_cb3db10a612648::t_83e748a1d8783d 1-21
+src/router.tsx
+  s_cb3db10a612648::t_0c631f1ff7dbbf 1-4,6
+  s_67cd5dd8a6b1d2::t_366cfe5ab56877 5
+content/docs/meta.json
+  s_cb3db10a612648::t_39aacdc62dae38 1-15
+pnpm-lock.yaml
+  s_cb3db10a612648::t_41401cc7ffcc0d 1-5753
+src/routes/llms[.]txt.ts
+  s_cb3db10a612648::t_892838d1272247 1-12
+src/lib/source.ts
+  s_cb3db10a612648::t_12e16c23cedf4c 1-52
+content/docs/docs-workflow.mdx
+  s_cb3db10a612648::t_96e832f9bcc1e6 1-54
+source.config.ts
+  s_67cd5dd8a6b1d2::t_55a93bed5c2452 1-20,47-49,51-64,68-71,74-81,83-109
+  s_67cd5dd8a6b1d2::t_015aef6d8efdfc 25,32-35
+  s_67cd5dd8a6b1d2::t_d8d6d1c9e5d7eb 22-23,40,43-46,50,65-67,82
+  s_67cd5dd8a6b1d2::t_656769c52b2bbe 21,24,26-31,36-39,41-42,72-73
+.gitignore
+  s_cb3db10a612648::t_630a28f7e4ab39 1-15
+public/shared-core.svg
+  s_cb3db10a612648::t_114629b9c9c492 1-66
+content/docs/shared-core.mdx
+  s_cb3db10a612648::t_aa6d849dc3733c 1-20,22-51
+  s_67cd5dd8a6b1d2::t_656769c52b2bbe 21
+src/components/lookup-example.tsx
+  s_65c5eea69366b4::t_0c9535492ad189 1-5,7-36
+  s_67cd5dd8a6b1d2::t_9c0b49fa8f940f 6
+playwright.config.ts
+  s_cb3db10a612648::t_748a505e9ebeb4 1-13
+src/routes/_docs/docs.$.tsx
+  s_67cd5dd8a6b1d2::t_366cfe5ab56877 1-34,36-54,75
+  s_67cd5dd8a6b1d2::t_b2b2fd052db8d4 55-74
+  s_67cd5dd8a6b1d2::t_015aef6d8efdfc 35
+public/favicon.svg
+  s_cb3db10a612648::t_bf75f63bb50ce9 1-6
+src/styles/app.css
+  s_65c5eea69366b4::t_721281c44f04c9 1-17,19-21,23-25,27,65-71,73-80
+  s_67cd5dd8a6b1d2::t_9c0b49fa8f940f 18,22,26,28-64,72,81
+public/wordmark-dark-bg.svg
+  s_cb3db10a612648::t_344fc6dd4d8a2d 1-33
+src/components/copy-markdown.tsx
+  s_67cd5dd8a6b1d2::t_ec436cc4cf9658 8-91
+  s_65c5eea69366b4::t_2db7dc708a3137 1-7,92-100
+content/docs/first-milestone.mdx
+  s_cb3db10a612648::t_0d6ae5fef77d9e 1-43
+src/components/mdx.tsx
+  s_cb3db10a612648::t_0818e5c640f495 1-8,10,12,20-21,23-25,27-28,30-31
+  s_67cd5dd8a6b1d2::t_656769c52b2bbe 9,29
+  s_67cd5dd8a6b1d2::t_9c0b49fa8f940f 11,13-19,22,26
+package.json
+  s_cb3db10a612648::t_86447849e4c3c1 1-67
+lefthook.yml
+  s_cb3db10a612648::t_4958ee80d3d445 1-4
+vite.config.ts
+  s_67cd5dd8a6b1d2::t_9c0b49fa8f940f 20-27
+  s_cb3db10a612648::t_b2812bcc3a5878 1-19,28-40
+src/routes/llms.$.ts
+  s_cb3db10a612648::t_7909eac974a9e7 1-20
+content/examples/date.ts
+  s_cb3db10a612648::t_69474f07ffb72c 1-3
+src/lib/llms.ts
+  s_cb3db10a612648::t_a9859263366175 1-16
+scripts/check-links.test.mjs
+  s_67cd5dd8a6b1d2::t_e9b330fef676f0 1-37
+Dockerfile
+  s_cb3db10a612648::t_62615bd98e51b0 1-17
+tests/docs.spec.ts
+  s_cb3db10a612648::t_b74c7c162f75dc 1-24,38-44,46-47,63,77-78,98-188,192-227,229-237,241-254,271-272,274-276,290-308
+  s_67cd5dd8a6b1d2::t_28ebd1e6fc9162 25-37,45,48-62,64-76,79-97,189-191,228,238-240,255-270,273,277-289
+scripts/check-links.mjs
+  s_67cd5dd8a6b1d2::t_69d8873be83bb1 4-12,14-19,21-54
+  s_67cd5dd8a6b1d2::t_015aef6d8efdfc 13
+  s_cb3db10a612648::t_ee2473a146e226 1-3,20
+content/examples/location.ts
+  s_cb3db10a612648::t_5d5f837e505971 1-7
+.dockerignore
+  s_cb3db10a612648::t_440a8b0ae7c24b 1-11
+content/docs/architecture.mdx
+  s_cb3db10a612648::t_092fa9de9024f9 1-47
+commitlint.config.js
+  s_cb3db10a612648::t_0ca69bef1e8cf6 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "8c8a344c3bb38534f33f29e3093b444080e14a23",
+  "prompts": {},
+  "sessions": {
+    "s_65c5eea69366b4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c70e-2e48-7fb2-b601-495197bfcaae",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Zack <heyloyep@gmail.com>"
+    },
+    "s_67cd5dd8a6b1d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cb6f-cabc-7802-af50-7eb06d2c182c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    },
+    "s_cb3db10a612648": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cad9-aa0f-7fa3-84fc-32178666a6ec",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Zack <heyloyep@gmail.com>"
+    }
+  }
+}

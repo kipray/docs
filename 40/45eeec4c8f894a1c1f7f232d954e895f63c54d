@@ -1,0 +1,39 @@
+.dockerignore
+  s_cb3db10a612648::t_a402695fed0d08 3-4
+Dockerfile
+  s_cb3db10a612648::t_99a0878c7be7e1 3-5,7
+README.md
+  s_cb3db10a612648::t_263cfae23fc69f 9,12-13,20,25,28,61,63,72-74,93-95,103-105,108,117,119,129-131,134
+content/docs/docs-workflow.mdx
+  s_cb3db10a612648::t_579cd86e457d24 11,14-15,37-38,47-49
+lefthook.yml
+  s_cb3db10a612648::t_0384df46d2679e 4
+package.json
+  s_cb3db10a612648::t_cd1ce08e5c7eee 4,11,13,18
+playwright.config.ts
+  s_cb3db10a612648::t_9a6a73286c3a3f 9
+pnpm-lock.yaml
+  s_cb3db10a612648::t_7e8bb57fcadbe3 1-5753
+pnpm-workspace.yaml
+  s_cb3db10a612648::t_23d50d7e61ed4f 1-4
+scripts/smoke.mjs
+  s_cb3db10a612648::t_e0484114513e59 81-82
+tests/docs.spec.ts
+  s_cb3db10a612648::t_a4f550b36749a3 113,116-118,122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "4045eeec4c8f894a1c1f7f232d954e895f63c54d",
+  "prompts": {},
+  "sessions": {
+    "s_cb3db10a612648": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cad9-aa0f-7fa3-84fc-32178666a6ec",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Zack <heyloyep@gmail.com>"
+    }
+  }
+}

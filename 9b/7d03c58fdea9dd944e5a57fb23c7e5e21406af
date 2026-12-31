@@ -1,0 +1,19 @@
+.impeccable/config.json
+  s_cb3db10a612648::t_3208cade127b4e 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "9b7d03c58fdea9dd944e5a57fb23c7e5e21406af",
+  "prompts": {},
+  "sessions": {
+    "s_cb3db10a612648": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cad9-aa0f-7fa3-84fc-32178666a6ec",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Zack <heyloyep@gmail.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+.gitignore
+  s_cb3db10a612648::t_f80dda8326b7a4 1
+README.md
+  s_cb3db10a612648::t_942c8fddcf9cad 1-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "5bb4ab45ab897f723f425dd43c05a910806970e3",
+  "prompts": {},
+  "sessions": {
+    "s_cb3db10a612648": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cad9-aa0f-7fa3-84fc-32178666a6ec",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Zack <heyloyep@gmail.com>"
+    }
+  }
+}

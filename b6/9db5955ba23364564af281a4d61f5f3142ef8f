@@ -1,0 +1,41 @@
+.gitignore
+  s_cb3db10a612648::t_8874c694dac732 14-15
+README.md
+  s_cb3db10a612648::t_f39be892fc7d33 20,36,92-103
+package-lock.json
+  s_cb3db10a612648::t_791c7b1d94463c 21,1767-1782,6237-6265
+package.json
+  s_cb3db10a612648::t_f0b8876e577e76 17-18,33
+playwright.config.ts
+  s_cb3db10a612648::t_66afd992f7827d 1-13
+scripts/smoke.mjs
+  s_cb3db10a612648::t_e0ccb362e115aa 31-33,47,50
+src/components/copy-markdown.tsx
+  s_cb3db10a612648::t_d668a547e7a68e 1-68
+src/routes/_docs/docs.$.tsx
+  s_cb3db10a612648::t_862587829edee8 2,5,7,10-16,43
+src/routes/_docs/route.tsx
+  s_cb3db10a612648::t_31c81620121dab 5,9-15,21
+src/routes/llms.$.ts
+  s_cb3db10a612648::t_dfa376f58f799d 2,8-10
+tests/docs.spec.ts
+  s_cb3db10a612648::t_837895a4bfe76e 1-69
+tsconfig.json
+  s_cb3db10a612648::t_849dfe82260adf 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "b69db5955ba23364564af281a4d61f5f3142ef8f",
+  "prompts": {},
+  "sessions": {
+    "s_cb3db10a612648": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cad9-aa0f-7fa3-84fc-32178666a6ec",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Zack <heyloyep@gmail.com>"
+    }
+  }
+}

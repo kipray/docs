@@ -1,0 +1,20 @@
+source.config.ts
+  h_f0766e80fd3864 31
+src/components/copy-markdown.tsx
+  h_f0766e80fd3864 21
+src/components/document-footer.tsx
+  h_f0766e80fd3864 31
+src/styles/app.css
+  h_f0766e80fd3864 26-29,31,34-38,40,49,57,69,107,114,118,124-125,127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "43f3f1d6b43d37e6fb83749539e958f81b5225b0",
+  "prompts": {},
+  "humans": {
+    "h_f0766e80fd3864": {
+      "author": "Zack <heyloyep@gmail.com>"
+    }
+  }
+}

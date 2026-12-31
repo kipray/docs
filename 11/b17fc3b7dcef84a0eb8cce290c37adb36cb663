@@ -1,0 +1,28 @@
+source.config.ts
+  h_f0766e80fd3864 67-76
+src/components/copy-markdown.tsx
+  h_f0766e80fd3864 18-22,65-66
+src/components/docs-brand.tsx
+  h_f0766e80fd3864 6
+src/components/document-footer.tsx
+  h_f0766e80fd3864 12-16,28-33,37-39,52,55-58
+src/components/lookup-example.tsx
+  h_f0766e80fd3864 5-11,14-20,22-26,28-32
+src/routes/__root.tsx
+  h_f0766e80fd3864 53
+src/routes/_docs/docs.$.tsx
+  h_f0766e80fd3864 41-44,47-49
+src/styles/app.css
+  h_f0766e80fd3864 22,40,45,53,57,63-69,72,75,97,112-131,135,139,168,170,174,176-177,181-183
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "11b17fc3b7dcef84a0eb8cce290c37adb36cb663",
+  "prompts": {},
+  "humans": {
+    "h_f0766e80fd3864": {
+      "author": "Zack <heyloyep@gmail.com>"
+    }
+  }
+}

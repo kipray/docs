@@ -1,0 +1,43 @@
+Dockerfile
+  s_cb3db10a612648::t_7fd9e0533125af 14-15
+README.md
+  s_cb3db10a612648::t_9222536e8c0edb 18-21,34-37,81-82,91
+content/docs/index.mdx
+  s_cb3db10a612648::t_43f5faab2b25b2 15
+scripts/smoke.mjs
+  s_cb3db10a612648::t_48b4bde422bf6e 4,6,23-32,40-42,45-54,81
+src/lib/source.ts
+  s_cb3db10a612648::t_27c4f525ca0768 10-25
+src/routeTree.gen.ts
+  s_cb3db10a612648::t_295b44ee0885cc 14-15,17,29-38,44-48,57-58,60,65-66,68,75-76,78,83-84,86-95,101-102,104,123-136,144-150,176-177,179
+src/routes/_docs/docs.$.tsx
+  s_cb3db10a612648::t_db3bc64b4c0566 3,7,17-23,33-36,46,54-58
+src/routes/_docs/route.tsx
+  s_cb3db10a612648::t_b594352b06fede 34
+src/routes/healthz.ts
+  s_cb3db10a612648::t_0b60a0c1990ec1 1-11
+src/routes/llms.$.ts
+  s_cb3db10a612648::t_a3ffcbf92f4840 1-20
+src/routes/llms[.]txt.ts
+  s_cb3db10a612648::t_bd56838f0845ce 1-17
+src/styles/app.css
+  s_cb3db10a612648::t_060eb1b08326ba 73,116
+vite.config.ts
+  s_cb3db10a612648::t_6d9d66d7258800 20-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "d8c3969ebd9564654d57b42619fdca5ad9ba33db",
+  "prompts": {},
+  "sessions": {
+    "s_cb3db10a612648": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cad9-aa0f-7fa3-84fc-32178666a6ec",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Zack <heyloyep@gmail.com>"
+    }
+  }
+}

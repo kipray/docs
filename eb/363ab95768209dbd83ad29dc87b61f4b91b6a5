@@ -1,0 +1,75 @@
+.dockerignore
+  s_cb3db10a612648::t_cccf9d3f82ad8a 1-8
+.gitignore
+  s_cb3db10a612648::t_85ff114f7e42ec 2-13
+Dockerfile
+  s_cb3db10a612648::t_05febf2b0d74e8 1-14
+PRODUCT.md
+  s_cb3db10a612648::t_c8472af966a518 1-19
+README.md
+  s_cb3db10a612648::t_0d66fb1f1d247e 3,5,7-81
+content/docs/architecture.mdx
+  s_cb3db10a612648::t_939342079c07b8 1-40
+content/docs/first-milestone.mdx
+  s_cb3db10a612648::t_5a6657c7fde021 1-36
+content/docs/index.mdx
+  s_cb3db10a612648::t_4a5d43cc9bddbd 1-21
+content/docs/meta.json
+  s_cb3db10a612648::t_e759e99809c7fe 1-13
+content/docs/shared-core.mdx
+  s_cb3db10a612648::t_cfc4610cccf697 1-28
+package-lock.json
+  s_cb3db10a612648::t_2c62f76f8ee557 1-7488
+package.json
+  s_cb3db10a612648::t_e204d211c8eb3d 1-44
+public/favicon.svg
+  s_cb3db10a612648::t_080ca16f85cd62 1-6
+public/shared-core.svg
+  s_cb3db10a612648::t_572eb414389d3e 1-66
+public/wordmark-dark-bg.svg
+  s_cb3db10a612648::t_6c6d1faf378149 1-33
+public/wordmark.svg
+  s_cb3db10a612648::t_e06fe8933a933b 1-32
+scripts/smoke.mjs
+  s_cb3db10a612648::t_999eade3efec99 1-58
+src/components/lookup-example.tsx
+  s_cb3db10a612648::t_97770fa5438e99 1-22
+src/lib/source.ts
+  s_cb3db10a612648::t_fd9bbba3d30e93 1-17
+src/routeTree.gen.ts
+  s_cb3db10a612648::t_889a4cd736c5e1 1-129
+src/router.tsx
+  s_cb3db10a612648::t_708f1481f8faad 1-6
+src/routes/__root.tsx
+  s_cb3db10a612648::t_b5044923851abb 1-38
+src/routes/_docs/docs.$.tsx
+  s_cb3db10a612648::t_09c0108277aeef 1-51
+src/routes/_docs/route.tsx
+  s_cb3db10a612648::t_5ea166d3bd8938 1-39
+src/routes/api/search.ts
+  s_cb3db10a612648::t_1e4a95b30eca64 1-9
+src/routes/index.tsx
+  s_cb3db10a612648::t_01f35ca55ae9a0 1-7
+src/styles/app.css
+  s_cb3db10a612648::t_03e50bd2540c73 1-118
+tsconfig.json
+  s_cb3db10a612648::t_e6201601a9d911 1-16
+vite.config.ts
+  s_cb3db10a612648::t_9ea7c35e10abe0 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "eb363ab95768209dbd83ad29dc87b61f4b91b6a5",
+  "prompts": {},
+  "sessions": {
+    "s_cb3db10a612648": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cad9-aa0f-7fa3-84fc-32178666a6ec",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Zack <heyloyep@gmail.com>"
+    }
+  }
+}

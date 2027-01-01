@@ -68,6 +68,12 @@ The [MDX configuration](source.config.ts) extends the Fumadocs preset. It keeps 
 
 Run `pnpm run check:links` to check local Markdown links, literal `href` values on MDX links and cards, and anchors for headings, type table rows and code tabs. Both production builds run this check first. External URLs are skipped. Commit changes to dependencies together with the updated `pnpm-lock.yaml`.
 
+## Status badges
+
+The homepage and every article use [DocsStatusBadge](src/components/status-badge.tsx) in the footer. It links to [Kipray Status](https://status.kipray.com/) in a new tab and shows only the Docs monitor. The browser loads the SVG directly, so the documentation site needs no API key.
+
+For another service, add its monitor ID to the status Worker's public list and render `<StatusBadge service={{ name: 'API', monitorId: 12345678 }} />` with the actual name and ID. Use `<StatusBadge />` to show the combined status of all public services.
+
 ## Build behavior
 
 Nitro prerenders the homepage, the documents linked from `/docs`, `/llms.txt` and `/llms-full.txt`. A failed render stops the build. Cloudflare serves clean URLs from HTML files, while Node serves directory indexes. The navigation includes document metadata so moving between pages loads the selected MDX bundle without a separate metadata request. Search, individual Markdown exports and the health endpoint run on demand.

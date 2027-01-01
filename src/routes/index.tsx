@@ -3,6 +3,7 @@ import Link from 'fumadocs-core/link'
 import { HomeLayout } from 'fumadocs-ui/layouts/home'
 import ArrowRight from 'lucide-react/icons/arrow-right'
 import ChevronRight from 'lucide-react/icons/chevron-right'
+import { DocsStatusBadge } from '@/components/status-badge'
 import { guides, layoutOptions } from '@/lib/navigation'
 
 const introduction = 'Kipray is a proposed coding agent for the terminal and desktop. Both clients will share one core.'
@@ -76,6 +77,9 @@ function Home() {
             ))}
           </ul>
         </nav>
+        <footer>
+          <DocsStatusBadge />
+        </footer>
       </div>
     </HomeLayout>
   )

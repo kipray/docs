@@ -1,5 +1,18 @@
 import { expect, test, type Page } from '@playwright/test'
 
+const statusPage = 'https://status.kipray.com/'
+const docsBadge = `${statusPage}badge/ur-805234135.svg`
+
+// Keep the documentation tests independent of the production status service.
+test.beforeEach(async ({ page }) => {
+  await page.route(docsBadge, route =>
+    route.fulfill({
+      contentType: 'image/svg+xml',
+      body: '<svg xmlns="http://www.w3.org/2000/svg" width="99" height="20"><text y="14">status · down</text></svg>',
+    }),
+  )
+})
+
 async function openDocument(page: Page, url: string) {
   await page.goto(url)
   // A prerendered page is visible before the client can handle input.
@@ -26,6 +39,9 @@ test.describe('homepage without JavaScript', () => {
   test('only exposes navigation that works before hydration', async ({ page }) => {
     await page.goto('/')
     await expect(page.getByRole('button', { name: 'Open Search' })).toBeHidden()
+    const status = page.locator('footer').getByRole('link', { name: 'Kipray Docs status' })
+    await expect(status).toHaveAttribute('href', statusPage)
+    await expect(status.getByRole('img')).toHaveAttribute('src', docsBadge)
     await page.getByRole('link', { name: 'Read the docs' }).click()
     await expect(page).toHaveTitle('Introduction · Kipray Docs')
   })
@@ -359,5 +375,12 @@ test('the footer follows the current document and keeps its source separate from
   await expect(page).toHaveTitle('Docs workflow · Kipray Docs')
   await expect(source).toHaveCount(0)
   await expect(navigation.getByRole('link')).toHaveCount(1)
+  const status = footer.getByRole('link', { name: 'Kipray Docs status' })
+  await expect(status.getByRole('img')).toHaveAttribute('src', docsBadge)
+  await expect(status).toHaveAttribute('href', statusPage)
+  await expect(status).toHaveAttribute('target', '_blank')
+  await status.scrollIntoViewIfNeeded()
+  await status.getByRole('img').evaluate((image: HTMLImageElement) => image.decode())
+  await expect(status.getByRole('img')).toHaveCSS('height', '20px')
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(375)
 })

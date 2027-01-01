@@ -5,6 +5,7 @@ import { useFooterItems } from 'fumadocs-ui/utils/use-footer-items'
 import ArrowLeft from 'lucide-react/icons/arrow-left'
 import ArrowRight from 'lucide-react/icons/arrow-right'
 import ArrowUpRight from 'lucide-react/icons/arrow-up-right'
+import { DocsStatusBadge } from './status-badge'
 
 function OriginalLink({ url }: { url: string }) {
   const [github] = resolveLinkItems({ githubUrl: url })
@@ -50,7 +51,6 @@ export function DocumentFooter({ url, originalUrl }: { url: string; originalUrl?
   const index = pages.findIndex(page => page.url === url)
   const previous = pages[index - 1]
   const next = index >= 0 ? pages[index + 1] : undefined
-  if (!originalUrl && !previous && !next) return null
 
   return (
     <footer className="@container mt-4">
@@ -64,6 +64,7 @@ export function DocumentFooter({ url, originalUrl }: { url: string; originalUrl?
           {next && <PageLink page={next} next />}
         </nav>
       )}
+      <DocsStatusBadge />
     </footer>
   )
 }
